@@ -32,9 +32,9 @@
 ---
 
 
-### About 👩🏽‍💻💚
+### About me 👩🏽‍💻💚
 
-I am currently a final-year B.Tech Information Technology student at Velammal College of Engineering and Technology, with a **CGPA of 8.81**, graduating in 2027. I love building software applications and exploring how machine learning can solve practical problems.
+I am currently a final-year B.Tech Information Technology student at Velammal College of Engineering and Technology, with current **CGPA of 8.81**, graduating in 2027. I love building software applications and exploring how machine learning can solve practical problems.
 
 ---
 
@@ -42,7 +42,7 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 
 | Project | Description | Stack |
 |---|---|---|
-| **Supply Chain Risk Assessment and Mitigation System** <br> *(Ongoing Final-Year Project)* | Assesses supply chain risks, predicts shipment delays and supports mitigation decisions with explainable predictions. | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
+| **Supply Chain Risk Assessment and Mitigation System** <br> *(Ongoing Final-Year Project)* | Assesses supply chain risks, predicts shipment delays, provides mitigation decisions and explainability . | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
 | **[LeukoFind](https://github.com/kavinaya005/LeukoFind)** | Detects Acute Lymphoblastic Leukemia from blood smear images using deep learning. | Python, TensorFlow, Keras, ResNet50, EfficientNetB3, Streamlit |
 
 ---
