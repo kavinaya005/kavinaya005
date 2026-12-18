@@ -21,18 +21,18 @@
 
 ---
 
-### About
+### About 👩🏽‍💻💚
 
-I am currently a final-year B.Tech Information Technology student at Velammal College of Engineering and Technology, graduating in 2027. I love building software applications and exploring how machine learning can solve practical problems.
+I am currently a final-year B.Tech Information Technology student at Velammal College of Engineering and Technology, with current **CGPA** of 8.81, graduating in 2027. I love building software applications and exploring how machine learning can solve practical problems.
 
-### Projects
+### Projects 💻
 
 | Project | Description | Stack |
 |---|---|---|
-| **[Intelligent Supply Chain Risk Assessment and Mitigation](YOUR_SUPPLY_CHAIN_REPOSITORY_URL)** <br> *Ongoing Final-Year Project* | Assesses supply chain risks, predicts shipment delays and supports mitigation decisions with explainable predictions. | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
-| **[LeukoFind – Leukemia Detection](https://github.com/kavinaya005/LeukoFind)** | Detects Acute Lymphoblastic Leukemia from blood smear images using deep learning. | Python, TensorFlow, Keras, ResNet50, EfficientNetB3, Streamlit |
+| **[Supply Chain Risk Assessment and Mitigation System]** *Ongoing Final-Year Project* | Assesses supply chain risks, predicts shipment delays and supports mitigation decisions with explainable predictions. | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
+| **[LeukoFind](https://github.com/kavinaya005/LeukoFind)** | Detects Acute Lymphoblastic Leukemia from blood smear images using deep learning. | Python, TensorFlow, Keras, ResNet50, EfficientNetB3, Streamlit |
 
-### Tech Stack & Skills
+### Tech Stack & Skills 
 
 **Languages**
 
@@ -65,7 +65,7 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
   <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,anaconda,figma&theme=light" />
 </p>
 
-### Achievements
+### Achievements 🏅
 
 - Published two IEEE conference papers in 2026:
   - **LeukoFind – ICISS 2026:** [Read Publication](https://doi.org/10.1109/ICISS67859.2026.11454059)
@@ -74,11 +74,11 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 
 ### Certifications & Courses
 
-- Complete SQL and Databases Bootcamp – Udemy · [Certificate](YOUR_SQL_UDEMY_CERTIFICATE_URL)
-- Cloud Computing for Beginners – Udemy · [Certificate](YOUR_CLOUD_UDEMY_CERTIFICATE_URL)
-- Generative AI with Large Language Models – DeepLearning.AI / Coursera · [Course](YOUR_DEEPLEARNING_AI_COURSE_URL)
+- Complete SQL and Databases Bootcamp – Udemy · [Certificate](https://www.udemy.com/certificate/UC-f669d5b1-a42d-4232-80bc-b698c10a3cba/)
+- Cloud Computing for Beginners – Udemy · [Certificate](https://www.udemy.com/certificate/UC-a7fc994e-08b6-42cf-ae03-7ef02b3efbc6/)
+- Generative AI with Large Language Models – DeepLearning.AI / Coursera ·
 
-### Currently Exploring
+### Currently Exploring 🔍
 
 - Working on my final-year project.
 - Strengthening Data Structures and Algorithms and problem-solving skills.
@@ -86,7 +86,7 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 - Learning new technologies and improving software development skills.
 - Actively exploring **Fresher Software Engineer, Graduate Trainee and Internship opportunities**.
 
-### Beyond the Code
+### Beyond the Code 📊
 
 - **Analytical Thinking:** Breaking complex problems into manageable parts.
 - **Problem-Solving:** Exploring practical approaches and learning through implementation.
