@@ -1,55 +1,72 @@
 
-<h1 align="center">Kavinaya A</h1>
+<h1 align="center"><strong>Kavinaya A</strong></h1>
 
 <p align="center">
-  Software Engineer &nbsp;|&nbsp; Machine Learning Engineer &nbsp;|&nbsp; AI Engineer
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=168B65&center=true&vCenter=true&width=600&lines=Software+Engineer;Machine+Learning+Engineer;AI+Engineer" alt="Software Engineer, Machine Learning Engineer, AI Engineer" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kavinaya05">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/kavinaya005">GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://leetcode.com/u/kavinaya05/">LeetCode</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:kavinaya1728@gmail.com">Email</a>
-</p>
+<table align="center" border="0">
+<tr>
+<td align="center" valign="middle">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=1000&color=168B65&center=true&vCenter=true&width=600&lines=Software+Engineer;Machine+Learning+Engineer;AI+Engineer" alt="Animated professional roles" />
-</p>
+<a href="https://www.linkedin.com/in/kavinaya05">LinkedIn</a>
+&nbsp;·&nbsp;
+<a href="https://github.com/kavinaya005">GitHub</a>
+&nbsp;·&nbsp;
+<a href="https://leetcode.com/u/kavinaya05/">LeetCode</a>
+&nbsp;·&nbsp;
+<a href="mailto:kavinaya1728@gmail.com">Email</a>
+
+</td>
+<td align="center" valign="middle">
+
+<img src="https://gifdb.com/images/high/umiko-ahagon-desktop-programming-eg5f8g2281ekfhde.gif" width="145" alt="Woman working on a laptop" />
+
+</td>
+</tr>
+</table>
 
 ---
 
 ### About 👩🏽‍💻💚
 
-I am currently a final-year B.Tech Information Technology student at Velammal College of Engineering and Technology, with current **CGPA** of 8.81, graduating in 2027. I love building software applications and exploring how machine learning can solve practical problems.
+I am currently a final-year B.Tech Information Technology student at Velammal College of Engineering and Technology, with a **CGPA of 8.81**, graduating in 2027. I love building software applications and exploring how machine learning can solve practical problems.
 
 ### Projects 💻
 
 | Project | Description | Stack |
 |---|---|---|
-| **Supply Chain Risk Assessment and Mitigation System** *Ongoing Final-Year Project* | Assesses supply chain risks, predicts shipment delays and supports mitigation decisions with explainable predictions. | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
+| **Supply Chain Risk Assessment and Mitigation System** <br> *Ongoing Final-Year Project* | Assesses supply chain risks, predicts shipment delays and supports mitigation decisions with explainable predictions. | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
 | **[LeukoFind](https://github.com/kavinaya005/LeukoFind)** | Detects Acute Lymphoblastic Leukemia from blood smear images using deep learning. | Python, TensorFlow, Keras, ResNet50, EfficientNetB3, Streamlit |
 
-### Tech Stack & Skills 
+### Tech Stack & Skills
 
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,mysql&theme=light" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 </p>
 
 **Backend & Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,ts&theme=light" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 </p>
 
 **AI / Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=light" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
 </p>
 
 **Core CS**
@@ -62,7 +79,11 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 **Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,colab,jupyter&theme=light" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 </p>
 
 ### Achievements 🏅
@@ -76,7 +97,7 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 
 - Complete SQL and Databases Bootcamp – Udemy · [Certificate](https://www.udemy.com/certificate/UC-f669d5b1-a42d-4232-80bc-b698c10a3cba/)
 - Cloud Computing for Beginners – Udemy · [Certificate](https://www.udemy.com/certificate/UC-a7fc994e-08b6-42cf-ae03-7ef02b3efbc6/)
-- Generative AI with Large Language Models – DeepLearning.AI / Coursera ·
+- Generative AI with Large Language Models – DeepLearning.AI / Coursera
 
 ### Currently Exploring 🔍
 
