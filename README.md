@@ -29,7 +29,7 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 
 | Project | Description | Stack |
 |---|---|---|
-| **[Supply Chain Risk Assessment and Mitigation System]** *Ongoing Final-Year Project* | Assesses supply chain risks, predicts shipment delays and supports mitigation decisions with explainable predictions. | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
+| **Supply Chain Risk Assessment and Mitigation System** *Ongoing Final-Year Project* | Assesses supply chain risks, predicts shipment delays and supports mitigation decisions with explainable predictions. | Python, CatBoost, Optuna, SHAP, FastAPI, React, TypeScript |
 | **[LeukoFind](https://github.com/kavinaya005/LeukoFind)** | Detects Acute Lymphoblastic Leukemia from blood smear images using deep learning. | Python, TensorFlow, Keras, ResNet50, EfficientNetB3, Streamlit |
 
 ### Tech Stack & Skills 
@@ -62,7 +62,7 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 **Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,anaconda,figma&theme=light" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,colab,jupyter&theme=light" />
 </p>
 
 ### Achievements 🏅
