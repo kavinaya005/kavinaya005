@@ -78,13 +78,6 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
 </p>
 
-**Core CS**
-
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Computer Networks
-
 **Tools**
 
 <p>
@@ -119,15 +112,5 @@ I am currently a final-year B.Tech Information Technology student at Velammal Co
 - Working on my final-year project.
 - Strengthening Data Structures and Algorithms and problem-solving skills.
 - Exploring Machine Learning and new AI Engineering skills.
-- Learning new technologies and improving software development skills.
 - Actively exploring **Fresher Software Engineer, Graduate Trainee and Internship opportunities**.
-
----
-
-### Beyond the Code 📊
-
-- **Analytical Thinking:** Breaking complex problems into manageable parts.
-- **Problem-Solving:** Exploring practical approaches and learning through implementation.
-- **Adaptability:** Learning new tools and technologies as project requirements evolve.
-- **Collaboration:** Open to sharing ideas, learning from others, and contributing to engineering teams.
-- **Continuous Learning:** Interested in exploring emerging technologies and building meaningful solutions.
+ 
